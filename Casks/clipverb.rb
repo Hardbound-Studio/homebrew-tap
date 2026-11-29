@@ -1,6 +1,6 @@
 cask "clipverb" do
-  version "0.5.8"
-  sha256 "abe0949af69bb327b016080e35800dc141dc36313f05e8656ec8caf6e8a4d023"
+  version "0.5.9"
+  sha256 "027a00d6ca89da2a04d7e31c342de83fc3808a2dbb9e54345889fa8bf417c6f7"
 
   url "https://downloads.clipverb.app/Clipverb_#{version}_universal.dmg"
   name "Clipverb"
