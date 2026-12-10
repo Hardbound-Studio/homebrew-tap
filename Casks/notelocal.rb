@@ -1,6 +1,6 @@
 cask "notelocal" do
-  version "0.1.16"
-  sha256 "ec1e29187fd60d010cb7ca7677c703ed9e9df134a96321f6d5c3dd6a45e9d829"
+  version "0.1.25"
+  sha256 "b0745dc545bcaebec34f8d4c4608daa85233047d6ed5c7ac492645b69972c9c2"
 
   url "https://hardboundstudio.com/downloads/notelocal/Notelocal-#{version}-mac.zip"
   name "Notelocal"
@@ -12,6 +12,7 @@ cask "notelocal" do
     regex(/Notelocal[._-]v?(\d+(?:\.\d+)+)[._-]mac\.zip/i)
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :ventura
 
