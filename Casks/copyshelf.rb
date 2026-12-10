@@ -1,6 +1,6 @@
 cask "copyshelf" do
-  version "0.3.6"
-  sha256 "912d40545058ff3446cfb14914c0cae8fa2c1dbdd571bbc8fc0d17e30c3e0a65"
+  version "0.3.7"
+  sha256 "cdbdea5ad20c2b64a22290b647f0d1f28cd0a5e63c430ee195fb8870a6d67d03"
 
   url "https://downloads.copyshelf.app/CopyShelf-#{version}-mac.zip"
   name "CopyShelf"
