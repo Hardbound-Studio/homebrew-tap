@@ -1,6 +1,6 @@
 cask "dictiq" do
-  version "0.5.2"
-  sha256 "197c1302b7b14f3214ea4d259d08859116532897c08bec821744f8869e8dbded"
+  version "0.5.3"
+  sha256 "1a679ec50ced42aa09c43130ccc759c4c8525b18433e33c412c95f189af63f74"
 
   url "https://models.dictiq.app/downloads/Dictiq-#{version}-macOS.zip"
   name "Dictiq"
