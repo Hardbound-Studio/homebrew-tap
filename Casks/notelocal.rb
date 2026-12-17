@@ -12,7 +12,6 @@ cask "notelocal" do
     regex(/Notelocal[._-]v?(\d+(?:\.\d+)+)[._-]mac\.zip/i)
   end
 
-  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :ventura
 
