@@ -1,6 +1,6 @@
 cask "dictiq" do
-  version "0.5.3"
-  sha256 "1a679ec50ced42aa09c43130ccc759c4c8525b18433e33c412c95f189af63f74"
+  version "0.5.4"
+  sha256 "49db4cdf2e76dde5a7e04df8571a6f0bf7a0378853b035bd576c8e4410de2d1c"
 
   url "https://models.dictiq.app/downloads/Dictiq-#{version}-macOS.zip"
   name "Dictiq"
@@ -12,6 +12,7 @@ cask "dictiq" do
     regex(/Dictiq[._-]v?(\d+(?:\.\d+)+)[._-]macOS\.zip/i)
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :ventura
 
