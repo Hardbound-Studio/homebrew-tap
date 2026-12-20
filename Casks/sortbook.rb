@@ -1,6 +1,6 @@
 cask "sortbook" do
-  version "1.0.13"
-  sha256 "c364769c95d21c734d15b94ad175533b669c5be62da356533e79e0f5e75aeed2"
+  version "1.0.15"
+  sha256 "4e4d50512eb12a4af062ef9cd3f8c4a7def84c86b2d111e7b41c5a98fb64937c"
 
   url "https://sortbook.app/download/Sortbook_#{version}_aarch64.dmg"
   name "Sortbook"
