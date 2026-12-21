@@ -1,6 +1,6 @@
 cask "reopen" do
-  version "0.2.20,066dcb6"
-  sha256 "06e0735db44db357a5cb19f9692ce494f8dddd39c5e201d2aeae7d4d7866e11d"
+  version "0.2.21,d25eee2"
+  sha256 "ee23a2126d467962f06932bfce41548ab59f5dca93227989ee7e0270f4406080"
 
   url "https://downloads.reopenpdf.app/mac/#{version.csv.first}-#{version.csv.second}/Reopen_#{version.csv.first}_aarch64.dmg"
   name "Reopen"
