@@ -1,17 +1,18 @@
 cask "booksrail" do
-  version "1.0.0"
-  sha256 "2c74fd706cf7c911f26b889353715ed6489b30a5835551d2d83ee512ff900271"
+  version "1.1.0"
+  sha256 "f3890ab867b8e4133746b1903ef6f688580fa3ef9fbb49d03c21a3ae54528b19"
 
-  url "https://downloads.booksrail.app/BooksRail-#{version}-mac.zip"
+  url "https://downloads.booksrail.app/BooksRail-#{version}-mac.dmg"
   name "BooksRail"
   desc "Accounting and reporting for real estate"
   homepage "https://booksrail.app/"
 
   livecheck do
     url "https://booksrail.app/download/"
-    regex(/BooksRail[._-]v?(\d+(?:\.\d+)+)[._-]mac\.zip/i)
+    regex(/BooksRail[._-]v?(\d+(?:\.\d+)+)[._-]mac\.dmg/i)
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
