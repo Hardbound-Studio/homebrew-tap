@@ -1,6 +1,6 @@
 cask "capkb" do
-  version "0.7.5"
-  sha256 "591dc0850b7bf0f015a9f3377a6b76d725e6d64a76518fa3f89a4b913138004c"
+  version "0.7.6"
+  sha256 "41e057979bb7647792e3eb27706dded87941929e313d28a83ab0e3cbb2f2e6c9"
 
   url "https://downloads.capkb.app/CapKB-#{version}-mac.zip"
   name "CapKB"
