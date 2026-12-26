@@ -1,6 +1,6 @@
 cask "notelocal" do
-  version "0.1.27"
-  sha256 "6458fb97965fc1313a043515c58f7ca586a897d0e6c6ac24ef2f91ef747336ac"
+  version "0.1.28"
+  sha256 "4976ae75765d467bd6330cfc2aa3be084271d2fcec2c1b94a8276dffd3fd6e33"
 
   url "https://hardboundstudio.com/downloads/notelocal/Notelocal-#{version}-mac.zip"
   name "Notelocal"
