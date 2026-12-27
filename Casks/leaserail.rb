@@ -1,6 +1,6 @@
 cask "leaserail" do
-  version "0.2.5"
-  sha256 "32f1713daacac6a34284168f4ee8d7fcf8b8be996a7bacbc97a3f013db1cbc12"
+  version "0.2.6"
+  sha256 "b34e8343fb91924d0b4b2eaa96ba2db9b9ef5c92a6027a085c910aa8dbcff98f"
 
   url "https://downloads.leaserail.app/LeaseRail-#{version}-mac.zip"
   name "LeaseRail"
