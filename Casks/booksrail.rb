@@ -1,6 +1,6 @@
 cask "booksrail" do
-  version "1.1.4"
-  sha256 "a987479854288311129c3a1fa5db82be731441f55944264b37aad001dbcc45e8"
+  version "1.1.5"
+  sha256 "f8853c1cc2e46a5ab615016cdead8e0d2d6590046f1d093d8c9948486369d13a"
 
   url "https://downloads.booksrail.app/BooksRail-#{version}-mac.dmg"
   name "BooksRail"
