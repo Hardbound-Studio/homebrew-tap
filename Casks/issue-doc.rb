@@ -1,6 +1,6 @@
 cask "issue-doc" do
-  version "1.0.4"
-  sha256 "f162684254bb16a2e1106905c7a5695923da13bc12def0ce2514a8241b6ba463"
+  version "1.0.5"
+  sha256 "6fb902cd0bfb46dde4fae898ac85ca519d1e4c2194a0179b501435d07f821319"
 
   url "https://downloads.issuedoc.app/IssueDoc-#{version}-aarch64.dmg"
   name "Issue Doc"
